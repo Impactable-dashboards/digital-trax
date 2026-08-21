@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Intelligence Room | Digital Trax Consulting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<!--
+============================================================
+ RECOMMENDATION VARIABLES  ·  single source of truth
+============================================================
+ THESIS: Digital Trax builds demand engines for clients and runs none for itself.
+   A founder-led content engine creates demand, LinkedIn qualifies and retargets,
+   Google captures the agency-searchers who already exist, and every layer
+   compounds into the warm pool Digital Trax lacks today.
+ ENTRY MOTION: Founder-led thought leadership + LinkedIn retargeting and light account-based.
+ RECOMMENDED OPTION: Option 1, Founder Engine + LinkedIn (pinned).
+ STARTING MOTIONS: founder content, LinkedIn retargeting, DemandSense signals, most-engaged named accounts.
+ GOOGLE ROLE: capture lane, real agency-search volume (verify week one), added at Option 2.
+ CHANNEL ORDER: Create + Connect first, Capture (Google) next, Activate + Extend later.
+ HERO SEGMENTS:
+   pinned native-only  = The Under-Served Series A Marketer (launch now, entry option)
+   combo (ad-activity)  = The Founder Running Their Own Ads (expansion)
+   combo (hiring/intent) = The Agency-Switcher (expansion)
+============================================================
+-->
+<style>
+:root{
+  --asphalt:#0A0A0C;--concrete:#15151A;--court:#22222A;--bone:#F4F1EA;--chalk:#D8D4C8;
+  --navy:#0D2D5E;--navy-deep:#071A38;--blue:#1B9BD1;--blue-soft:#5BB8E0;
+  --canopy:#D4FF3D;--moss:#7BAA3E;--terracotta:#C4521F;--hazard:#FF5A1F;--clay:#FFB627;--jet-pink:#FF2D7A;
+  --bg:var(--asphalt);--surface:var(--concrete);--line:var(--court);--ink:var(--bone);--muted:#9a9788;--card:#15151A;
+  --canopy-text:#D4FF3D;--moss-text:#8Fc24e;--clay-text:#FFB627;--blue-text:#5BB8E0;--terra-text:#E0794A;--pink-text:#FF6FA3;
+  --panel-deep:#071A38;--panel-mid:#0D2D5E;
+  --barcanopy:#D4FF3D;--barblue:#1B9BD1;--barterra:#C4521F;--barclay:#FFB627;--barmoss:#7BAA3E;--barpink:#FF2D7A;--barnavy:#0D2D5E;
+}
+[data-theme="light"]{
+  --bg:#F4F1EA;--surface:#FBFAF6;--line:#E0DCCF;--ink:#161512;--muted:#6b6659;--card:#FFFFFF;--chalk:#4a463c;
+  --canopy-text:#5C7200;--moss-text:#4a7a20;--clay-text:#b07800;--blue-text:#0f6a92;--terra-text:#9c3d13;--pink-text:#c01458;
+}
+.dark-panel{--canopy-text:#D4FF3D;--blue-text:#5BB8E0;--moss-text:#8FC24E;}
+.dark-panel .btn.ghost{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.75)}
+.dark-panel .btn.ghost:hover{border-color:rgba(255,255,255,.6);color:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.55;font-size:15px;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+.mono{font-family:'JetBrains Mono',monospace}
+a{color:var(--blue-text);text-decoration:none}
+nav.top{position:sticky;top:0;z-index:50;background:var(--panel-deep);border-bottom:1px solid rgba(255,255,255,.08)}
+nav.top .inner{max-width:1120px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-family:'JetBrains Mono';font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#F4F1EA;font-weight:700;white-space:nowrap}
+.brand .sep{color:rgba(216,212,200,.6);font-size:10px;font-weight:400;margin-left:8px;letter-spacing:.1em}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-left:6px}
+.tab{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:rgba(216,212,200,.72);background:none;border:1px solid transparent;padding:7px 11px;border-radius:7px;cursor:pointer;transition:all .16s;white-space:nowrap}
+.tab:hover{color:#fff;border-color:rgba(255,255,255,.18)}
+.tab.active{color:var(--asphalt);background:var(--canopy);font-weight:700}
+.navright{margin-left:auto;display:flex;align-items:center;gap:9px}
+.nav-cta{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:8px 13px;border-radius:7px;background:var(--blue);color:#04121f;white-space:nowrap}
+.themeBtn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#F4F1EA;width:32px;height:32px;border-radius:7px;cursor:pointer;font-size:14px}
+.view{display:none;animation:fade .25s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+section.blk{padding:46px 0;border-bottom:1px solid var(--line)}
+section.blk:last-child{border-bottom:none}
+.secnum{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.24em;color:var(--pink-text);margin-bottom:11px}
+.kicker{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-text);margin-bottom:14px}
+h1.big{font-family:'Archivo Black',sans-serif;font-size:clamp(32px,5.4vw,60px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+h1.big em{color:var(--canopy-text);font-style:italic;display:inline-block;transform:skewX(-5deg)}
+h2.sec{font-family:'Archivo Black',sans-serif;font-size:clamp(24px,3.4vw,38px);line-height:1;letter-spacing:-.02em;text-transform:uppercase}
+h2.sec em{color:var(--canopy-text);font-style:italic}
+h3.sub{font-family:'Archivo Black',sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:-.01em;margin:34px 0 12px}
+h3.sub em{color:var(--canopy-text);font-style:italic}
+.lede{max-width:800px;margin-top:16px;color:var(--chalk);font-size:16.5px}
+.sub{max-width:840px;margin-top:12px;color:var(--chalk)}
+p.body{max-width:840px;margin:12px 0;color:var(--ink)}
+.metastrip{display:flex;gap:24px;flex-wrap:wrap;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin-bottom:15px}
+.card.tl{border-left:4px solid var(--canopy)}.card.tb{border-left:4px solid var(--blue)}.card.tt{border-left:4px solid var(--terracotta)}.card.tc{border-left:4px solid var(--clay)}.card.tm{border-left:4px solid var(--moss)}
+.card h4{font-family:'Archivo Black';font-size:18px;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:5px}
+.card .role{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.chhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.chhead .clabel{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.chhead .ctitle{font-family:'Archivo Black';font-size:18px;text-transform:uppercase;letter-spacing:-.01em}
+.chhead .ctags{margin-left:auto;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:820px){.grid3,.grid4,.grid2{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0}
+.tag{font-family:'JetBrains Mono';font-size:11.5px;background:rgba(0,0,0,.05);border:1px solid var(--line);color:var(--chalk);padding:4px 10px;border-radius:6px}
+[data-theme="dark"] .tag{background:rgba(255,255,255,.05)}
+.tag.ex{border-color:color-mix(in srgb,var(--terracotta) 45%,transparent);color:var(--terra-text)}
+.tag.sz{border-color:color-mix(in srgb,var(--blue) 45%,transparent);color:var(--blue-text)}
+.tag.sig{border-color:color-mix(in srgb,var(--clay) 45%,transparent);color:var(--clay-text)}
+.why{background:rgba(0,0,0,.04);border-left:3px solid var(--canopy);border-radius:0 8px 8px 0;padding:12px 15px;margin-top:13px;font-size:14px;color:var(--ink)}
+[data-theme="dark"] .why{background:rgba(212,255,61,.06)}
+.why b{color:var(--canopy-text)}
+.card.tt .why{border-left-color:var(--terracotta)}.card.tt .why b{color:var(--terra-text)}
+.card.tb .why{border-left-color:var(--blue)}.card.tb .why b{color:var(--blue-text)}
+.card.tc .why{border-left-color:var(--clay)}.card.tc .why b{color:var(--clay-text)}
+.card.tm .why{border-left-color:var(--moss)}.card.tm .why b{color:var(--moss-text)}
+.ev{font-size:13.5px;color:var(--muted);margin-top:10px}
+.ev b{color:var(--ink)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.stat .n{font-family:'Archivo Black';font-size:30px;line-height:1;color:var(--canopy-text)}
+.stat .l{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:7px}
+.badge{font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:20px;font-weight:700;white-space:nowrap;display:inline-block}
+.bh{background:rgba(123,170,62,.18);color:var(--moss-text)}
+.bm{background:rgba(255,182,39,.16);color:var(--clay-text)}
+.bl{background:rgba(154,151,136,.16);color:var(--muted)}
+[data-theme="light"] .bh{color:#39601a}[data-theme="light"] .bm{color:#6b4a00}[data-theme="light"] .bl{color:#565143}
+.bstart{background:var(--canopy);color:var(--asphalt)}
+.bbuild{background:rgba(27,155,209,.18);color:var(--blue-text)}
+.blater{background:rgba(154,151,136,.16);color:var(--muted)}
+.pill{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:20px;background:rgba(0,0,0,.05);border:1px solid var(--line);color:var(--chalk)}
+[data-theme="dark"] .pill{background:rgba(255,255,255,.05)}
+.callout{background:rgba(0,0,0,.03);border:1px solid var(--line);border-left:3px solid var(--canopy);border-radius:12px;padding:22px 24px;margin:24px 0}
+[data-theme="dark"] .callout{background:linear-gradient(135deg,rgba(212,255,61,.07),rgba(27,155,209,.05))}
+.callout.blue{border-left-color:var(--blue)}.callout.clay{border-left-color:var(--clay)}.callout.terra{border-left-color:var(--terracotta)}
+.callout .k{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--canopy-text);margin-bottom:9px}
+.callout.blue .k{color:var(--blue-text)}.callout.clay .k{color:var(--clay-text)}.callout.terra .k{color:var(--terra-text)}
+.callout p{color:var(--ink);font-size:14.5px}.callout b{color:var(--ink)}
+.tbl{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+.tbl th{text-align:left;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line)}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--chalk)}
+.tbl td.k{color:var(--ink);font-weight:600}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.scroll .tbl,.scroll .kw,.scroll .pm{min-width:640px}}
+.ftable{width:100%;border-collapse:collapse;margin-top:10px}
+.ftable td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13.5px}
+.ftable td.lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);width:180px}
+.ftable td.val{color:var(--ink)}
+.ftable tr:last-child td{border-bottom:none}
+.kw{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+.kw th{text-align:left;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line)}
+.kw td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--chalk)}
+.kw td.term{color:var(--ink);font-family:'JetBrains Mono';font-size:12px}
+.tierlabel{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono';font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:30px 0 14px;font-weight:700}
+.tierlabel .d{width:11px;height:11px;border-radius:50%}
+.tw .d{background:var(--canopy)}.tw{color:var(--canopy-text)}
+.tabm .d{background:var(--blue)}.tabm{color:var(--blue-text)}
+.tcold .d{background:var(--terracotta)}.tcold{color:var(--terra-text)}
+figure{margin:26px 0}
+.fig{width:100%;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:22px}
+.figscroll{overflow-x:auto}
+@media(max-width:700px){.figscroll svg{min-width:600px}}
+svg{width:100%;height:auto;display:block}
+figcaption{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.03em;color:var(--muted);margin-top:12px;line-height:1.5}
+.svglabel{font-family:'JetBrains Mono';font-size:11px;fill:var(--ink)}
+.svgmuted{font-family:'JetBrains Mono';font-size:10px;fill:var(--muted)}
+.svgnum{font-family:'Archivo Black';fill:var(--ink)}
+details{margin:12px 0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:12px 16px;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.03)}
+[data-theme="dark"] summary{background:rgba(255,255,255,.04)}
+summary::-webkit-details-marker{display:none}
+summary .chip{font-weight:700;color:var(--canopy-text);border:1px solid var(--line);border-radius:5px;padding:0 7px;font-size:13px}
+details[open] summary .chip{color:var(--terra-text)}
+details[open] summary .verb{display:none}
+.dbody{padding:6px 16px 14px}
+ul.clean{list-style:none;margin:10px 0}
+ul.clean li{position:relative;padding-left:22px;margin:7px 0;color:var(--ink)}
+ul.clean li::before{content:'▸';position:absolute;left:0;color:var(--canopy-text)}
+.btn{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:14px 22px;border-radius:8px;display:inline-block;transition:transform .15s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--canopy);color:var(--asphalt)}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.move{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;cursor:pointer;transition:border-color .15s,transform .15s;display:block}
+.move:hover{border-color:var(--canopy);transform:translateY(-2px)}
+.move .mn{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em;color:var(--pink-text);margin-bottom:8px}
+.move .mt{font-family:'Archivo Black';font-size:16px;text-transform:uppercase;margin-bottom:6px}
+.move .md{font-size:13.5px;color:var(--chalk)}
+.move .arrow{font-family:'JetBrains Mono';font-size:11px;color:var(--canopy-text);margin-top:10px;letter-spacing:.06em}
+.hs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px;display:flex;flex-direction:column}
+.hs.pinned{border:1px solid color-mix(in srgb,var(--canopy) 55%,var(--line));box-shadow:0 0 0 3px color-mix(in srgb,var(--canopy) 14%,transparent)}
+.hs .htag{font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.hs .t-native{color:var(--asphalt);background:var(--canopy);padding:2px 7px;border-radius:5px;font-weight:700}
+.hs .t-combo{color:var(--blue-text);border:1px solid color-mix(in srgb,var(--blue) 45%,transparent);padding:2px 7px;border-radius:5px}
+.hs .star{color:var(--canopy-text)}
+.hs .nm{font-family:'Archivo Black';font-size:18px;line-height:1.02;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:7px}
+.hs .ch{font-family:'Fraunces',serif;font-style:italic;font-size:15px;color:var(--chalk);margin-bottom:13px}
+.hs .rl{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:9px 0 5px}
+.hs .recipe{font-size:12.5px;color:var(--chalk);line-height:1.5}
+.hs .size{font-family:'JetBrains Mono';font-size:12px;color:var(--blue-text);margin-top:auto;padding-top:12px}
+.hs .size .inf{color:var(--muted);font-size:10.5px}
+.hs .why2{font-size:12.5px;color:var(--ink);border-top:1px solid var(--line);margin-top:12px;padding-top:11px}
+.hs .why2 b{color:var(--canopy-text)}
+.pm{width:100%;border-collapse:separate;border-spacing:0;margin-top:18px;font-size:13px}
+.pm th,.pm td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.pm .rowlbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);width:180px}
+.pm .ohead{font-family:'Archivo Black';font-size:16px;text-transform:uppercase}
+.pm .price{font-family:'Archivo Black';font-size:22px;color:var(--canopy-text)}
+.pm .per{font-family:'JetBrains Mono';font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pm td.rec{background:var(--panel-deep);color:#F4F1EA}
+.pm td.rec .ohead{color:#fff}
+.pm td.rec .price{color:#D4FF3D}
+.pm td.rec .per{color:rgba(216,212,200,.7)}
+.pm .rectint{background:rgba(13,45,94,.06)}
+[data-theme="dark"] .pm .rectint{background:rgba(91,184,224,.08)}
+.recpill{font-family:'JetBrains Mono';font-size:9px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;background:var(--canopy);color:var(--asphalt);padding:3px 8px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.ck{color:var(--moss-text);font-weight:700}
+.cx{color:var(--muted)}
+.cp{color:var(--clay-text);font-weight:700}
+td.rec .ck{color:#8FC24E}td.rec .cp{color:#FFB627}td.rec .cx{color:rgba(216,212,200,.55)}
+.freebar{background:rgba(0,0,0,.03);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:13.5px;color:var(--ink)}
+[data-theme="dark"] .freebar{background:rgba(123,170,62,.08)}
+.ctablock{background:var(--panel-deep);border-radius:16px;padding:40px 36px;margin-top:30px;text-align:center}
+.ctablock h2{font-family:'Archivo Black';font-size:clamp(24px,3.4vw,36px);text-transform:uppercase;color:#F4F1EA;line-height:1.02}
+.ctablock h2 em{color:#D4FF3D;font-style:italic}
+.ctablock p{color:rgba(216,212,200,.85);max-width:600px;margin:14px auto 0;font-size:15px}
+.ctablock .btnrow{justify-content:center}
+.foot{padding:30px 0 60px}
+.foot .fb{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:700}
+.foot .note{color:var(--muted);font-size:11.5px;margin-top:12px;max-width:860px;line-height:1.6}
+.hl{color:var(--canopy-text)}
+</style>
+</head>
+<body>
+<nav class="top dark-panel">
+  <div class="inner">
+    <div class="brand">IMPACTABLE<span class="sep">// Intelligence Room</span></div>
+    <div class="tabs">
+      <button class="tab active" data-v="overview">Overview</button>
+      <button class="tab" data-v="whitespace">White Space</button>
+      <button class="tab" data-v="targeting">Targeting</button>
+      <button class="tab" data-v="ecosystem">Ecosystem</button>
+      <button class="tab" data-v="howitworks">How It Works</button>
+      <button class="tab" data-v="paths">Paths Forward</button>
+    </div>
+    <div class="navright">
+      <a class="nav-cta" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+      <button class="themeBtn" id="themeBtn" aria-label="Toggle theme">☾</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- ============ OVERVIEW ============ -->
+<section class="view active" id="overview">
+  <section class="blk">
+    <div class="kicker">Prepared for Digital Trax Consulting</div>
+    <h1 class="big">Sell the engine<br>you build for <em>everyone else.</em></h1>
+    <p class="lede">Digital Trax runs a sharp, senior paid-media operation for its clients, and almost none of that motion for itself. Ten specialist agencies make the same handful of promises, most of them price above you, and the tier you serve best gets handed junior teams elsewhere. This room lays out the lane nobody is running, the buyers who feel it most, and the sequence that turns the founder voice you already have into demand. It is built entirely from public sources, with no account access.</p>
+    <div class="btnrow">
+      <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a strategy call</a>
+      <a class="btn ghost" data-goto="paths" href="#paths">See the paths forward</a>
+    </div>
+    <div class="metastrip">
+      <span>digitaltraxconsulting.com</span><span>Senior B2B paid media</span><span>10 competitors analysed</span><span>20 August 2026</span>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">THE THESIS &nbsp;·&nbsp; FIVE MOVES</div>
+    <h2 class="sec">Not a channel. <em>A sequence.</em></h2>
+    <p class="body">Digital Trax builds demand engines for clients and runs none for itself. The move is a founder-led content engine that LinkedIn qualifies and retargets, Google that captures the agency-searchers who already exist, and a signal layer that proves it. Here are the five moves, each links to its detail.</p>
+    <div class="grid3" style="margin-top:20px">
+      <a class="move" data-goto="whitespace" href="#whitespace"><div class="mn">MOVE 01</div><div class="mt">Own the tier the big shops skip</div><div class="md">The quality specialists price above ten thousand a month or hand the smaller account to juniors. That tier, served by an all-senior team, is the open lane.</div><div class="arrow">See the white space →</div></a>
+      <a class="move" data-goto="howitworks" href="#howitworks"><div class="mn">MOVE 02</div><div class="mt">Lead with the founder's voice</div><div class="md">Shlomo already posts credible operator takes. A founder-led content engine is the cheapest demand in the system and needs no creative discovery to start.</div><div class="arrow">See how it works →</div></a>
+      <a class="move" data-goto="targeting" href="#targeting"><div class="mn">MOVE 03</div><div class="mt">Qualify with LinkedIn, the hub</div><div class="md">LinkedIn is the only layer that filters the content and site audience firmographically, retargets it, and surfaces the accounts leaning in.</div><div class="arrow">See the targeting →</div></a>
+      <a class="move" data-goto="howitworks" href="#howitworks"><div class="mn">MOVE 04</div><div class="mt">Capture the search that exists</div><div class="md">Unlike most categories, buyers actively search for a paid-media partner. Google captures that in-market demand and conquers competitor terms.</div><div class="arrow">See how it works →</div></a>
+      <a class="move" data-goto="howitworks" href="#howitworks"><div class="mn">MOVE 05</div><div class="mt">Prove it with influenced revenue</div><div class="md">Digital Trax runs HubSpot, so deals attach to campaigns. The report is influenced pipeline and hidden pipeline, not clicks.</div><div class="arrow">See how it works →</div></a>
+      <a class="move" data-goto="paths" href="#paths"><div class="mn">MOVE 06</div><div class="mt">Start small, earn the expansion</div><div class="md">Begin with the founder engine and LinkedIn alone. Google, then cold and the signal layer, are each earned by the layer below.</div><div class="arrow">See the paths forward →</div></a>
+    </div>
+  </section>
+</section>
+
+<!-- ============ WHITE SPACE ============ -->
+<section class="view" id="whitespace">
+  <section class="blk">
+    <div class="secnum">WHITE SPACE &nbsp;·&nbsp; SECTION 01</div>
+    <h2 class="sec">The lane <em>nobody is running</em></h2>
+    <p class="sub">Ten agencies that compete for Digital Trax's clients or occupy the positioning it aspires to, read from their own sites, reviews, and pricing. This is one of the most saturated messaging markets in business-to-business marketing. The opportunity is not a sharper version of the same claim. It is the tier and the promise the whole field ignores.</p>
+
+    <h3 class="sub">Everyone says the <em>same four things</em></h3>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 250" role="img" aria-label="Messaging saturation by theme">
+          <g class="svglabel" font-size="11">
+            <text x="0" y="34">Pipeline, not vanity metrics</text><rect x="360" y="22" width="500" height="18" rx="4" fill="var(--barterra)"/><text x="854" y="36" class="svgmuted" text-anchor="end" fill="#fff" font-size="9">VERY HIGH</text>
+            <text x="0" y="66">Senior, no junior handoff</text><rect x="360" y="54" width="430" height="18" rx="4" fill="var(--barterra)"/><text x="784" y="68" class="svgmuted" text-anchor="end" fill="#fff" font-size="9">HIGH</text>
+            <text x="0" y="98">Full-funnel, no silos</text><rect x="360" y="86" width="420" height="18" rx="4" fill="var(--barterra)"/><text x="774" y="100" class="svgmuted" text-anchor="end" fill="#fff" font-size="9">HIGH</text>
+            <text x="0" y="130">Transparency and clear reporting</text><rect x="360" y="118" width="405" height="18" rx="4" fill="var(--barclay)"/><text x="759" y="132" class="svgmuted" text-anchor="end" font-size="9">HIGH</text>
+            <text x="0" y="162">Data-driven and attribution</text><rect x="360" y="150" width="315" height="18" rx="4" fill="var(--barclay)"/><text x="669" y="164" class="svgmuted" text-anchor="end" font-size="9">MEDIUM</text>
+            <text x="0" y="194">Less guesswork, accountability</text><rect x="360" y="182" width="300" height="18" rx="4" fill="var(--barclay)"/><text x="654" y="196" class="svgmuted" text-anchor="end" font-size="9">MEDIUM</text>
+            <text x="0" y="226">Free audit as the entry offer</text><rect x="360" y="214" width="270" height="18" rx="4" fill="var(--barmoss)"/><text x="624" y="228" class="svgmuted" text-anchor="end" font-size="9">MEDIUM</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Saturation read from public messaging across the ten agencies, not a survey. The point is structural: the claims Digital Trax currently leads with are the crowded ones. Note that Ironpaper already runs "Less Guesswork. More Pipeline.", almost word for word Digital Trax's own tagline.</figcaption>
+    </figure>
+
+    <div class="scroll"><table class="tbl" style="min-width:640px">
+      <thead><tr><th>Saturated theme</th><th>Who says it</th><th>Saturation</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Pipeline and revenue, not vanity metrics</td><td>Refine Labs, Directive, Hey Digital, Ironpaper, Gripped, Disruptive, Single Grain, The B2B Playbook</td><td><span class="badge bm">Very high</span></td></tr>
+        <tr><td class="k">Senior strategists, no junior handoff</td><td>WebMechanix, Directive, Hey Digital, KlientBoost, Ironpaper</td><td><span class="badge bm">High</span></td></tr>
+        <tr><td class="k">Full-funnel and integrated, no silos</td><td>Directive, Gripped, Disruptive, Single Grain, Ironpaper, WebMechanix</td><td><span class="badge bm">High</span></td></tr>
+        <tr><td class="k">Transparency and clear reporting</td><td>Directive, Gripped, KlientBoost, Disruptive</td><td><span class="badge bm">High</span></td></tr>
+        <tr><td class="k">Less guesswork, clarity, accountability</td><td>Ironpaper, Disruptive, and Digital Trax's current tagline</td><td><span class="badge bl">Medium</span></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="sub">Where the market <em>leaves room</em></h3>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 470" role="img" aria-label="Competitor positioning map">
+          <line x1="120" y1="40" x2="120" y2="410" stroke="var(--line)"/>
+          <line x1="120" y1="410" x2="870" y2="410" stroke="var(--line)"/>
+          <text x="125" y="34" class="svgmuted">Senior, specialist execution</text>
+          <text x="125" y="428" class="svgmuted">Commodity or junior execution</text>
+          <text x="130" y="452" class="svgmuted">Accessible budget ($3k to $10k/mo)</text>
+          <text x="868" y="452" class="svgmuted" text-anchor="end">Enterprise budget ($50k+/mo)</text>
+          <rect x="140" y="70" width="250" height="120" rx="10" fill="none" stroke="var(--barcanopy)" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="152" y="92" class="svglabel" fill="var(--canopy-text)" font-size="11" font-weight="700">OPEN LANE</text>
+          <text x="152" y="110" class="svgmuted" font-size="9.5">Senior execution at the</text>
+          <text x="152" y="124" class="svgmuted" font-size="9.5">tier the specialists skip</text>
+          <g font-size="10" class="svgmuted">
+            <circle cx="470" cy="95" r="5" fill="var(--barterra)"/><text x="480" y="99">Hey Digital</text>
+            <circle cx="710" cy="110" r="5" fill="var(--barterra)"/><text x="720" y="114">Refine Labs</text>
+            <circle cx="660" cy="132" r="5" fill="var(--barterra)"/><text x="670" y="136">Directive</text>
+            <circle cx="475" cy="150" r="5" fill="var(--barterra)"/><text x="485" y="154">Gripped</text>
+            <circle cx="430" cy="185" r="5" fill="var(--barterra)"/><text x="440" y="189">Ironpaper</text>
+            <circle cx="505" cy="250" r="5" fill="var(--barclay)"/><text x="515" y="254">KlientBoost</text>
+            <circle cx="735" cy="235" r="5" fill="var(--barclay)"/><text x="745" y="239">WebMechanix</text>
+            <circle cx="720" cy="275" r="5" fill="var(--barclay)"/><text x="730" y="279">Disruptive</text>
+            <circle cx="765" cy="310" r="5" fill="var(--barclay)"/><text x="775" y="314">Single Grain</text>
+            <circle cx="215" cy="250" r="5" fill="var(--barmoss)"/><text x="225" y="254">The B2B Playbook</text>
+            <circle cx="305" cy="235" r="6" fill="var(--barblue)"/><text x="315" y="239" fill="var(--blue-text)">Digital Trax today</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Positioning is indicative, read from public messaging and pricing, not a survey. The quality specialists cluster top-right, at enterprise budgets. The one shop at the accessible tier leads with strategy and consulting. The top-left lane, senior done-for-you execution at the accessible tier, is open, and Digital Trax already has the team to move into it.</figcaption>
+    </figure>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">WHITE SPACE &nbsp;·&nbsp; SECTION 02</div>
+    <h2 class="sec">Four lanes Digital Trax <em>can own</em></h2>
+    <p class="sub">Filtered to what Digital Trax can hold on the strength of what it already does. Each lane is tied to a specific buyer and a real proof point.</p>
+
+    <div class="card tl">
+      <div class="chhead"><span class="clabel" style="color:var(--canopy-text)">LANE 01, CORE</span><span class="ctitle">Senior execution at the tier the specialists skip</span></div>
+      <p class="body" style="margin-top:0">A large population of Series A and lower-mid-market companies has a real budget of three to ten thousand a month, but the quality specialists price above it or hand it to junior teams, so it ends up with junior-staffed generalists or strategy-only shops.</p>
+      <div class="ev"><b>Evidence:</b> Directive's own reviews note lower-budget clients get less attention. WebMechanix is best-fit at fifty thousand a month and up. KlientBoost and Hey Digital want serious budgets. The one shop courting the small tier leads with strategy, not senior paid execution.</div>
+      <div class="why"><b>Ties to:</b> the Series A or lower-mid-market Head of Marketing or founder with a three-to-ten-thousand budget who refuses junior-level work. <b>Opportunity:</b> high.</div>
+    </div>
+
+    <div class="card tb">
+      <div class="chhead"><span class="clabel" style="color:var(--blue-text)">LANE 02</span><span class="ctitle">Fixing the conversion layer as the lead promise</span></div>
+      <p class="body" style="margin-top:0">Broken tracking and weak conversion are the most common reasons paid does not work for smaller companies, yet at this tier almost no one leads with fixing the measurement layer before scaling spend.</p>
+      <div class="ev"><b>Evidence:</b> Digital Trax's own service pages already emphasize Pixel, Conversions Interface, and event setup, and the founder was Director of Conversion Optimization at WebMechanix. This is depth, not a category to claim: KlientBoost already owns paid-plus-conversion at scale, so the honest framing is rigor brought to the accessible tier.</div>
+      <div class="why"><b>Ties to:</b> the founder burned by agencies that just ran ads and never fixed why the funnel leaked. <b>Opportunity:</b> medium to high.</div>
+    </div>
+
+    <div class="card tl">
+      <div class="chhead"><span class="clabel" style="color:var(--canopy-text)">LANE 03</span><span class="ctitle">Founder-led demand creation, made accessible</span></div>
+      <p class="body" style="margin-top:0">Founder-brand content engines are the cheapest durable demand, but they are reserved for enterprise-priced shops and the founders' own brands. Nobody packages it as the entry motion for a three-to-ten-thousand company.</p>
+      <div class="ev"><b>Evidence:</b> Refine Labs and Single Grain prove the model works, and price it up-market. This is a growth direction Digital Trax would operationalize, since it has the creative and strategy skills but does not run this for itself today.</div>
+      <div class="why"><b>Ties to:</b> the founder who cannot afford the enterprise version of a content engine but needs demand created, not just captured. <b>Opportunity:</b> high.</div>
+    </div>
+
+    <div class="card tm">
+      <div class="chhead"><span class="clabel" style="color:var(--moss-text)">LANE 04, SECONDARY</span><span class="ctitle">One senior team across acquisition and retention</span></div>
+      <p class="body" style="margin-top:0">Most paid shops stop at the lead. Smaller companies cannot afford separate acquisition and lifecycle vendors, and coordination across two agencies wastes budget.</p>
+      <div class="ev"><b>Evidence:</b> Digital Trax's team explicitly spans acquisition, measurement, and retention, where most competitors are acquisition-only. This lane trades against sharper vertical focus, so it is a secondary position, not the primary one.</div>
+      <div class="why"><b>Ties to:</b> the lower-mid-market operator who needs acquisition and retention run by the same senior team. <b>Opportunity:</b> medium.</div>
+    </div>
+
+    <div class="callout"><div class="k">The unifying position</div><p><b>Senior, founder-attached paid media and conversion for business-to-business companies that have outgrown junior-run agencies but are not ready for a fifty-thousand-a-month enterprise retainer.</b> Every account run by operators, with tracking fixed before spend scales. That is the sentence the whole field leaves open.</p></div>
+
+    <h3 class="sub">Messaging to <em>dial back</em>, and what to own</h3>
+    <div class="grid2">
+      <div class="card tt">
+        <h4 style="font-size:15px">Dial back</h4>
+        <ul class="clean" style="margin-top:8px">
+          <li>"Hybrid consultancy" and "senior, full-funnel" as the lead. Nearly every competitor says it.</li>
+          <li>"Growth Starts When Guesswork Stops," which is near-identical to Ironpaper's occupied line.</li>
+          <li>The generalist business-to-business-and-ecommerce breadth as a headline, since specialists actively recruit against generalists.</li>
+          <li>Generic data-driven and transparency language, now table stakes.</li>
+        </ul>
+      </div>
+      <div class="card tl">
+        <h4 style="font-size:15px">Own instead</h4>
+        <ul class="clean" style="margin-top:8px">
+          <li>An all-senior team at an accessible budget floor, where the specialists cluster higher and skip the smaller tier.</li>
+          <li>A founder with real conversion-optimization pedigree personally attached to accounts.</li>
+          <li>Named-client video proof unusual for a shop this size.</li>
+          <li>The discipline to fix tracking and conversion before scaling spend.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout blue"><div class="k">A note on the frontier</div><p>It is tempting to call demand creation, influenced-revenue measurement, and reach Digital Trax's white space. But Digital Trax does not run these for itself either, so it sits inside <b>nobody does this at the accessible tier</b>, not ahead of it. These are the growth direction a system gets built around, covered in How It Works, not an advantage to claim today.</p></div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">WHITE SPACE &nbsp;·&nbsp; SECTION 03</div>
+    <h2 class="sec">The ten, <em>and where each is exposed</em></h2>
+    <p class="sub">All ten profiles, on screen. Read the pattern: the strong specialists sit at enterprise budgets, the generalists sit above Digital Trax's tier, and the accessible tier is thinly held.</p>
+
+    <div class="card tt"><div class="chhead"><span class="ctitle">WebMechanix</span><span class="ctags">webmechanix.com · $50k+/mo spend</span></div>
+      <div class="ev"><b>Positioning:</b> performance-based business-to-business demand generation, ROI-obsessed, now part of Level Agency.</div>
+      <div class="ev"><b>Differentiator:</b> full-funnel scale across paid, search, conversion optimization, and automation, with 190-plus people behind it.</div>
+      <div class="ev"><b>Vulnerability:</b> the enterprise floor puts it out of reach for the smaller tier. The local benchmark, and the founder's former employer, that leaves the accessible tier open.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Refine Labs</span><span class="ctags">refinelabs.com · ~$12k to $35k</span></div>
+      <div class="ev"><b>Positioning:</b> demand creation over demand capture, Brand, Demand, Expand.</div>
+      <div class="ev"><b>Differentiator:</b> the founder-brand and dark-social model, proprietary frameworks, a large thought-leadership footprint.</div>
+      <div class="ev"><b>Vulnerability:</b> up-market pricing and transformational scope. Not built for small budgets or channel-only execution. Proves the model Digital Trax should move toward, priced out of reach for its buyers.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Directive Consulting</span><span class="ctags">directiveconsulting.com · ~$10k to $30k/mo</span></div>
+      <div class="ev"><b>Positioning:</b> Customer Generation, optimize for acquisition cost and lifetime value, not lead volume.</div>
+      <div class="ev"><b>Differentiator:</b> a named methodology plus first-party attribution and financial modeling, exclusive to business-to-business software and tech.</div>
+      <div class="ev"><b>Vulnerability:</b> public reviews cite slower execution and lower-budget clients getting less hands-on attention, which is precisely the opening for a senior small-tier shop.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">KlientBoost</span><span class="ctags">klientboost.com · meaningful budgets</span></div>
+      <div class="ev"><b>Positioning:</b> outcome marketing, paid media and conversion optimization as two sides of the same problem.</div>
+      <div class="ev"><b>Differentiator:</b> paid, conversion optimization, and landing pages built in-house, with 200-plus case studies and a visible founder brand.</div>
+      <div class="ev"><b>Vulnerability:</b> cross-industry breadth over vertical depth. It already owns paid-plus-conversion at scale, which is why that is a credibility wedge for Digital Trax, not a category to claim.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Hey Digital</span><span class="ctags">heydigital.co · serious budget</span></div>
+      <div class="ev"><b>Positioning:</b> paid media for business-to-business software is all we do, explicitly anti-generalist.</div>
+      <div class="ev"><b>Differentiator:</b> software-only focus, in-house creative, a senior strategist as the dedicated lead per account.</div>
+      <div class="ev"><b>Vulnerability:</b> software-only, and it wants serious budget and existing product-market fit. The clearest argument against Digital Trax's generalist book, aimed at the same buyers.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Single Grain</span><span class="ctags">singlegrain.com · custom, mid and up</span></div>
+      <div class="ev"><b>Positioning:</b> revenue marketing systems that compound, AI-forward.</div>
+      <div class="ev"><b>Differentiator:</b> a founder-brand growth engine, the founder's podcasts carry a very large audience and drive client acquisition.</div>
+      <div class="ev"><b>Vulnerability:</b> broad business-to-business and consumer scope, and the founder brand is one person's, hard to replicate. Demonstrates that a personal brand can be the primary acquisition channel.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Disruptive Advertising</span><span class="ctags">disruptiveadvertising.com · premium</span></div>
+      <div class="ev"><b>Positioning:</b> extreme accountability, a full-funnel performance partner, not a narrow paid-search shop.</div>
+      <div class="ev"><b>Differentiator:</b> an audit-led entry, a ninety-day assurance, conversion and lifecycle in one house, over four hundred million dollars in spend managed.</div>
+      <div class="ev"><b>Vulnerability:</b> premium and enterprise-scaled. Closest to Digital Trax's own audit-and-accountability language, but larger, which confirms that framing is occupied above it.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Ironpaper</span><span class="ctags">ironpaper.com · custom, mid</span></div>
+      <div class="ev"><b>Positioning:</b> Less Guesswork. More Pipeline. A business-to-business-only growth agency for long and complex cycles.</div>
+      <div class="ev"><b>Differentiator:</b> account-based marketing plus demand generation plus high-performance websites and sales enablement, over twenty years.</div>
+      <div class="ev"><b>Vulnerability:</b> its tagline is nearly identical to Digital Trax's, a direct signal the guesswork-to-pipeline framing is taken. Website-and-automation-heavy, less a pure paid specialist.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">Gripped</span><span class="ctags">gripped.io · custom</span></div>
+      <div class="ev"><b>Positioning:</b> one integrated demand-generation programme, no silos, business-to-business software only.</div>
+      <div class="ev"><b>Differentiator:</b> integrated paid, search, content, account-based, and generative-engine optimization in ninety-day sprints, on transparent dashboards.</div>
+      <div class="ev"><b>Vulnerability:</b> a United Kingdom and Europe focus, and paid is part of a broader offer, not a standalone specialty. Recruits explicitly against generalists.</div>
+    </div>
+    <div class="card tt"><div class="chhead"><span class="ctitle">The B2B Playbook</span><span class="ctags">theb2bplaybook.com · from $1,580/mo</span></div>
+      <div class="ev"><b>Positioning:</b> ideal-customer-profile-first, strategy-first full-funnel demand generation, exclusively business-to-business.</div>
+      <div class="ev"><b>Differentiator:</b> a founder-led model and accessible pricing, with alignment workshops before campaigns.</div>
+      <div class="ev"><b>Vulnerability:</b> strategy and consulting-led rather than senior, done-for-you paid execution. The one competitor at the same accessible tier, and it leaves the done-for-you lane open, which is Digital Trax's cleanest opening.</div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ TARGETING ============ -->
+<section class="view" id="targeting">
+  <section class="blk">
+    <div class="secnum">TARGETING &nbsp;·&nbsp; SECTION 01</div>
+    <h2 class="sec">Who to <em>reach</em>, and the one to lead with</h2>
+    <p class="sub">The audience for Digital Trax's own demand generation: the founders and marketing leaders who would hire a senior paid-media partner. Three segments to lead with, before the mechanics. The pinned hero is buildable in LinkedIn Campaign Manager today with no data vendor, so the entry option can launch immediately. The two combos add a third-party signal later and are the reason to climb the option ladder. Account-based means account-based marketing; ideal profile means ideal customer profile.</p>
+
+    <div class="grid3" style="margin-top:20px">
+      <div class="hs pinned">
+        <div class="htag"><span class="t-native">LinkedIn native · launch now</span><span class="star">★ pinned</span></div>
+        <div class="nm">The Under-Served Series A Marketer</div>
+        <div class="ch">The Head of Marketing at a Series A company with a real budget and a team of one, tired of being handed a junior account manager.</div>
+        <div class="rl">Build recipe</div>
+        <div class="recipe">LinkedIn native only. Titles: Head of Marketing, Marketing Director, VP Marketing, Demand Generation Manager, Growth Lead. Seniority: Manager, Director, VP. Function: Marketing. Industry: Software and IT, technology, business-to-business services. Company size 11 to 200. Geography: United States.</div>
+        <div class="why2"><b>Why chase it:</b> the exact tier the big specialists deprioritize, and it needs no data to launch, so it maps to the recommended entry.</div>
+        <div class="size">Est. ~120K to 180K <span class="inf">· inferred, size at build</span></div>
+      </div>
+      <div class="hs">
+        <div class="htag"><span class="t-combo">LinkedIn + ad-activity signal · expansion</span></div>
+        <div class="nm">The Founder Running Their Own Ads</div>
+        <div class="ch">The founder personally running LinkedIn, Meta, or Google ads with no marketing hire, feeling every wasted dollar.</div>
+        <div class="rl">Build recipe</div>
+        <div class="recipe">Native: Founder, Owner, CEO. Company size 1 to 50. Business-to-business industries. United States. Plus a signal layer: currently running paid ads (Insight Tag, Meta Pixel, or Google Ads tag detected) via Clay or BuiltWith. Runs account-based-weighted if it builds thin.</div>
+        <div class="why2"><b>Why chase it:</b> proven budget, no team, personally feeling the pain. The ad-activity signal is the upsell to enrichment.</div>
+        <div class="size">Est. ~15K to 30K <span class="inf">· inferred, after signal filter</span></div>
+      </div>
+      <div class="hs">
+        <div class="htag"><span class="t-combo">LinkedIn + intent or hiring signal · expansion</span></div>
+        <div class="nm">The Agency-Switcher</div>
+        <div class="ch">A company mid-contract with an underperforming agency, or bringing paid in-house, right at the switch moment.</div>
+        <div class="rl">Build recipe</div>
+        <div class="recipe">Native marketing-leader filters on a company list, plus one switch signal: hiring a Paid Media or Growth role, engaging competitor-agency content via Trigify, an intent surge on agency terms via Bombora or G2, or a marketing-leadership change in the last six months.</div>
+        <div class="why2"><b>Why chase it:</b> the switch window is the highest-conversion moment in this market, and nobody targets the dissatisfaction trigger directly.</div>
+        <div class="size">Est. ~20K to 40K <span class="inf">· inferred, scored list</span></div>
+      </div>
+    </div>
+
+    <h3 class="sub">The efficiency <em>ladder</em></h3>
+    <p class="sub">Warm and fit-signalled audiences run first because they convert at a fraction of cold cost. The wider the band, the higher the cost per lead. Cold earns budget only after the tiers above it prove out.</p>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 240" role="img" aria-label="Audience efficiency ladder by cost per lead">
+          <g class="svglabel" font-size="11">
+            <text x="0" y="42">Warm first-party, bottom of funnel</text><rect x="360" y="30" width="120" height="20" rx="4" fill="var(--barmoss)"/><text x="490" y="45" class="svgmuted">$75 to $150 CPL</text>
+            <text x="0" y="92">Warm first-party, mid funnel</text><rect x="360" y="80" width="205" height="20" rx="4" fill="var(--barblue)"/><text x="575" y="95" class="svgmuted">$120 to $250 CPL</text>
+            <text x="0" y="142">Intent and fit account-based</text><rect x="360" y="130" width="340" height="20" rx="4" fill="var(--barclay)"/><text x="710" y="145" class="svgmuted">$250 to $400 CPL</text>
+            <text x="0" y="192">Very cold, broad title and seniority</text><rect x="360" y="180" width="480" height="20" rx="4" fill="var(--barterra)"/><text x="850" y="215" class="svgmuted" text-anchor="end">$300 to $600+ CPL</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Cost-per-lead bands from Impactable's business-to-business account dataset, indicative not a quote for this account. The plan starts high on the ladder where cost is lowest, and only funds cold after the warmer tiers prove efficient.</figcaption>
+    </figure>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">TARGETING &nbsp;·&nbsp; SECTION 02</div>
+    <h2 class="sec">The architecture <em>behind the plays</em></h2>
+    <p class="sub">Warm retargeting first where it exists, then named accounts, then selective cold, one at a time. Digital Trax has thin warm assets today, so the account-based tier carries the motion early while content and cold build the warm pool. Audience Expansion off everywhere, Audience Network off by default, suppression lists applied.</p>
+
+    <div class="tierlabel tcold"><span class="d"></span>Tier 1 · Warm retargeting · build tier, thin today</div>
+    <div class="grid3">
+      <div class="card tt"><h4 style="font-size:15px">Website visitors</h4><div class="ev">Google Tag Manager already fires sitewide. Confirm the LinkedIn Insight Tag is live, then retarget visitors filtered to fit, so spend does not chase job-seekers or vendors. Pair with Website Visitor ID to name the companies.</div></div>
+      <div class="card tt"><h4 style="font-size:15px">Ad and video engagers</h4><div class="ev">Everyone who engages an ad, views half a founder video, or visits the company page in the last 365 days. Empty today, it compounds the moment the founder content runs.</div></div>
+      <div class="card tt"><h4 style="font-size:15px">Customer list, matched</h4><div class="ev">Existing HubSpot contacts, past leads, and any newsletter list, uploaded on work email. The highest-intent warm pool Digital Trax already owns. Suppress current clients and the team.</div></div>
+    </div>
+
+    <div class="tierlabel tabm"><span class="d"></span>Tier 2 · Account-based target accounts · core of the motion</div>
+    <div class="grid2">
+      <div class="card tb"><h4 style="font-size:15px">Primary, the under-served tier</h4><div class="ev">Business-to-business tech, software, and professional-services companies at 11 to 200 headcount, United States, with signs of a real but sub ten-thousand budget. Layer person-level filters (Head of Marketing, Demand Generation, Growth; seniority Manager to VP) on the company list.</div>
+        <div class="tags"><span class="tag sz">Source: DemandSense, Clay, Sales Navigator</span></div></div>
+      <div class="card tb"><h4 style="font-size:15px">Secondary, founder-led small business</h4><div class="ev">Companies at 2 to 50 headcount where the founder is the buyer and likely the ad operator. Person-level filters: Owner, Founder, CXO. Faster decisions, strong fit for the founder-to-founder pitch.</div></div>
+    </div>
+
+    <div class="tierlabel tw"><span class="d"></span>Tier 3 · Selective cold plays · one at a time, as a data engine</div>
+    <div class="card tl">
+      <div class="tags"><span class="tag">Play A · Rank 1 · start here</span><span class="badge bh">Hero 1, under-served tier</span></div>
+      <table class="ftable">
+        <tr><td class="lbl">Job titles</td><td class="val">Head of Marketing, Marketing Director, VP Marketing, Demand Generation Manager, Growth Marketing Lead</td></tr>
+        <tr><td class="lbl">Seniority, function</td><td class="val">Manager, Director, VP · Marketing</td></tr>
+        <tr><td class="lbl">Industry, size</td><td class="val">Software and IT, technology, business-to-business services · 11 to 200</td></tr>
+        <tr><td class="lbl">Geography</td><td class="val">United States, split by region or industry to keep sets clean</td></tr>
+        <tr><td class="lbl">Exclusions</td><td class="val">Job-seekers, students, agencies, competitors, existing clients</td></tr>
+        <tr><td class="lbl">Estimated size</td><td class="val">~120K to 180K, inferred, size at build</td></tr>
+      </table>
+      <div class="why"><b>Why:</b> the tier the specialists price above or hand to juniors. Senior operators at a non-enterprise budget lands hardest here.</div>
+    </div>
+    <div class="card tl">
+      <div class="tags"><span class="tag">Play B · Rank 2 · proven budget</span><span class="badge bm">Hero 2, founder buyer</span></div>
+      <table class="ftable">
+        <tr><td class="lbl">Best run as</td><td class="val">Ad-activity signal overlay on a founder company list, plus a cold layer below</td></tr>
+        <tr><td class="lbl">Job titles, seniority</td><td class="val">Founder, Co-Founder, Owner, CEO · Owner, CXO</td></tr>
+        <tr><td class="lbl">Industry, size</td><td class="val">Business-to-business software, technology, professional services · 1 to 50</td></tr>
+        <tr><td class="lbl">Pair with signal</td><td class="val">Currently running paid ads (Insight Tag, Meta Pixel, Google Ads tag detected)</td></tr>
+        <tr><td class="lbl">Estimated size</td><td class="val">~15K to 30K, inferred, run account-based-weighted if under 25K</td></tr>
+      </table>
+      <div class="why"><b>Why:</b> proven budget and a personal stake in every wasted dollar. The founder-to-founder pitch and the founder's conversion pedigree convert this pool.</div>
+    </div>
+    <div class="card tt">
+      <div class="tags"><span class="tag">Play C · Rank 3 · tracking pain</span><span class="badge bm">Conversion wedge</span></div>
+      <table class="ftable">
+        <tr><td class="lbl">Job titles</td><td class="val">RevOps, Marketing Operations, Growth Engineer, Head of Growth</td></tr>
+        <tr><td class="lbl">Seniority, function</td><td class="val">Manager, Director · Marketing, Operations</td></tr>
+        <tr><td class="lbl">Member skills</td><td class="val">HubSpot, Salesforce, GA4, conversion tracking, attribution</td></tr>
+        <tr><td class="lbl">Size, geography</td><td class="val">~25K to 45K, inferred · United States</td></tr>
+      </table>
+      <div class="why"><b>Why:</b> owns the tracking that breaks first. Fixing the conversion layer before scaling spend speaks directly to this buyer, and it is the founder's home turf.</div>
+    </div>
+
+    <h3 class="sub">Budget <em>framework</em></h3>
+    <p class="sub">Digital Trax's own spend is not yet confirmed, so this is a shape, not a number. Warm is thin, so start on the cold-start split and shift toward the warm-start sixty-twenty-five-fifteen as the retargeting pool fills. Run one cold play at a time. Under roughly three to five thousand a month, run a single channel and a single cold audience.</p>
+    <div style="display:flex;height:46px;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:8px 0 4px;font-family:'JetBrains Mono';font-size:11px;font-weight:700">
+      <div style="flex:40;background:var(--terracotta);color:var(--bone);display:flex;align-items:center;justify-content:center">40% · Warm (builds fast)</div>
+      <div style="flex:35;background:var(--blue);color:#04121f;display:flex;align-items:center;justify-content:center">35% · Account-based</div>
+      <div style="flex:25;background:var(--moss);color:#0A0A0C;display:flex;align-items:center;justify-content:center">25% · Cold test</div>
+    </div>
+
+    <div class="callout terra"><div class="k">The data-collection engine</div><p><b>Digital Trax is net-new to running paid for itself, so early cold and account-based spend manufactures a warm retargeting pool, it does not close on first touch.</b> Judge it on retargeting return, target three to ten times, not cold cost per lead. Website Visitor ID and DemandSense name the anonymous visitors the Insight Tag collects and feed the account list.</p></div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">TARGETING &nbsp;·&nbsp; SECTION 03</div>
+    <h2 class="sec">Signals that find fit <em>and intent</em></h2>
+    <p class="sub">The nameable universe is large, so enrichment sharpens it into a scored list rather than a broad spray. Signals also feed the two combo hero segments.</p>
+    <div class="scroll"><table class="tbl" style="min-width:660px">
+      <thead><tr><th>Signal</th><th>What we do with it</th><th>Source, play</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Recent seed or Series A raise</td><td>Prioritize, budget is forming. Add to the scored account list.</td><td>Crunchbase, Clay · Hero 1</td></tr>
+        <tr><td class="k">Hiring a first marketer or Head of Marketing</td><td>Reach before they build a team.</td><td>LinkedIn Jobs, Trigify · Hero 1</td></tr>
+        <tr><td class="k">Hiring a Paid Media or paid-search role</td><td>A switch or in-housing window. Trigger outreach.</td><td>Job boards, Clay · Hero 3</td></tr>
+        <tr><td class="k">Running Insight Tag, Meta Pixel, Google Ads</td><td>Proven budget and possible dissatisfaction.</td><td>BuiltWith, Clay · Hero 2</td></tr>
+        <tr><td class="k">HubSpot or Salesforce in the stack</td><td>Maturity, a fit for the attribution and influenced-revenue story.</td><td>BuiltWith, Clay · all</td></tr>
+        <tr><td class="k">Intent surge on agency terms</td><td>Active evaluation now. Escalate to outreach and retargeting.</td><td>Bombora, 6sense, G2 · Hero 3</td></tr>
+        <tr><td class="k">Engaging competitor or founder content</td><td>In-market and reachable through the founder motion.</td><td>Trigify · Hero 3</td></tr>
+        <tr><td class="k">New marketing leader, under six months</td><td>Open vendor-selection window. Time the outreach.</td><td>LinkedIn, Clay · Hero 3</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout blue"><div class="k">Enrichment workflow</div><p>Build the scored list in Clay by combining the top signals, recent raise plus hiring plus ad-activity, into one scored account list. Upload to LinkedIn as a Matched Audience for the account-based motion, and hand the highest-scoring accounts to the founder for outreach.</p></div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">TARGETING &nbsp;·&nbsp; SECTION 04</div>
+    <h2 class="sec">Paid search is a <em>capture</em> layer</h2>
+    <p class="sub">Unlike most categories, agency search demand is real. Buyers actively search for a paid-media partner, so Google captures the ones already looking while the founder content creates the rest. Exact volumes are a week-one Keyword Planner pull; treat these as the map, not the forecast.</p>
+    <div class="scroll"><table class="kw" style="min-width:640px">
+      <thead><tr><th>Keyword theme</th><th>Intent</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td class="term">b2b ppc agency</td><td><span class="badge bh">High</span></td><td>Core category, real volume. Start term.</td></tr>
+        <tr><td class="term">linkedin ads agency / management</td><td><span class="badge bh">High</span></td><td>Matches the specialty. Start term.</td></tr>
+        <tr><td class="term">b2b demand generation agency</td><td><span class="badge bh">High</span></td><td>The reposition target term. Start term.</td></tr>
+        <tr><td class="term">saas ppc agency / saas marketing agency</td><td><span class="badge bh">High</span></td><td>Buyer-qualified. Start term.</td></tr>
+        <tr><td class="term">google ads agency for b2b</td><td><span class="badge bh">High</span></td><td>Channel-specific intent. Test.</td></tr>
+        <tr><td class="term">webmechanix / directive / klientboost alternative</td><td><span class="badge bh">High</span></td><td>Competitor conquest.</td></tr>
+        <tr><td class="term">how much does a ppc agency cost</td><td><span class="badge bm">Medium</span></td><td>Price-shopping, high fit.</td></tr>
+        <tr><td class="term">why are my linkedin ads not converting</td><td><span class="badge bm">Medium</span></td><td>Pain-aware, the conversion wedge.</td></tr>
+        <tr><td class="term">b2b paid media strategy / lead generation agency</td><td><span class="badge bm">Medium</span></td><td>Evaluating approach.</td></tr>
+        <tr><td class="term">conversion tracking agency / capi setup</td><td><span class="badge bm">Medium</span></td><td>The founder's home turf.</td></tr>
+        <tr><td class="term">what is demand generation</td><td><span class="badge bl">Low</span></td><td>Content only, feed content and retargeting.</td></tr>
+        <tr><td class="term">linkedin ads benchmarks b2b</td><td><span class="badge bl">Low</span></td><td>Founder-content magnet.</td></tr>
+        <tr><td class="term">digital trax (brand defense)</td><td><span class="badge bl">Brand</span></td><td>Defend the brand.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card tl"><h4 style="font-size:15px">Start with five or six</h4><div class="ev">b2b ppc agency, linkedin ads agency, b2b demand generation agency, saas ppc agency, one competitor-alternative term, plus brand defense. Keep budget modest, expand off what converts. Confirm volumes with Keyword Planner first.</div></div>
+      <div class="card tt"><h4 style="font-size:15px">Negative keywords</h4>
+        <ul class="clean" style="margin-top:6px">
+          <li>Jobs and careers: jobs, careers, salary, internship, hiring</li>
+          <li>Do-it-yourself and free: free, template, course, certification, tutorial</li>
+          <li>Wrong "trax": music, audio, the software product named Trax</li>
+          <li>Ecommerce-only: shopify, amazon ppc, dropshipping, while the focus is business-to-business</li>
+        </ul>
+      </div>
+    </div>
+    <div class="metastrip">
+      <span>Pinned hero · <b class="hl">The Under-Served Series A Marketer</b></span>
+      <span>Entry · <b class="hl">Founder content + LinkedIn</b></span>
+      <span>Google · <b class="hl">capture lane, real volume</b></span>
+    </div>
+  </section>
+</section>
+
+<!-- ============ ECOSYSTEM ============ -->
+<section class="view" id="ecosystem">
+  <section class="blk">
+    <div class="secnum">ECOSYSTEM &nbsp;·&nbsp; SECTION 01</div>
+    <h2 class="sec">Channels as <em>one motion</em>, not a menu</h2>
+    <p class="sub">Impactable runs every channel as one system with LinkedIn as the signals hub. Each layer has a job, and an order. Here is what runs where in Digital Trax's own growth, before the detail in How It Works.</p>
+    <div class="grid3" style="margin-top:18px">
+      <div class="card tl"><div class="chhead"><span class="clabel" style="color:var(--canopy-text)">CREATE</span><span class="ctitle">Make demand exist</span><span class="ctags"><span class="badge bstart">Start</span></span></div><div class="ev" style="color:var(--ink)">Founder-led content and Thought Leader Ads, the cheapest reach in the system.</div></div>
+      <div class="card tb"><div class="chhead"><span class="clabel" style="color:var(--blue-text)">CONNECT</span><span class="ctitle">Qualify and convert</span><span class="ctags"><span class="badge bstart">Start</span></span></div><div class="ev" style="color:var(--ink)">LinkedIn retargeting and account-based, the only firmographic filter and the hub.</div></div>
+      <div class="card tt"><div class="chhead"><span class="clabel" style="color:var(--terra-text)">CAPTURE</span><span class="ctitle">Harvest active demand</span><span class="ctags"><span class="badge bbuild">Build</span></span></div><div class="ev" style="color:var(--ink)">Google captures the agency-search demand that already exists.</div></div>
+      <div class="card tm"><div class="chhead"><span class="clabel" style="color:var(--moss-text)">ACTIVATE</span><span class="ctitle">Signal into conversation</span><span class="ctags"><span class="badge bbuild">Build</span></span></div><div class="ev" style="color:var(--ink)">Founder outreach to the accounts a signal says are leaning in.</div></div>
+      <div class="card tc"><div class="chhead"><span class="clabel" style="color:var(--clay-text)">EXTEND</span><span class="ctitle">Scale the qualified pool</span><span class="ctags"><span class="badge blater">Later</span></span></div><div class="ev" style="color:var(--ink)">Meta and programmatic inherit the pool once one exists.</div></div>
+      <div class="card tb"><div class="chhead"><span class="clabel" style="color:var(--blue-text)">INTELLIGENCE</span><span class="ctitle">The layer underneath</span><span class="ctags"><span class="badge bbuild">Build</span></span></div><div class="ev" style="color:var(--ink)">Website Visitor ID, DemandSense signals, and HubSpot sync for influenced revenue.</div></div>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">ECOSYSTEM &nbsp;·&nbsp; SECTION 02</div>
+    <h2 class="sec">The growth system <em>board</em></h2>
+    <p class="sub">The whole motion on one screen, across the five pillars of the system. Status is forward-looking: <span class="badge bstart">Start</span> is the recommended entry, <span class="badge bbuild">Build</span> comes during the engagement, <span class="badge blater">Later</span> is sequenced. Owner tags show who runs each motion.</p>
+    <div class="scroll"><table class="tbl" style="min-width:760px">
+      <thead><tr><th>Create</th><th>Connect</th><th>Capture</th><th>Convert</th><th>Compound</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>Founder thought leadership</b><br><span class="badge bstart">Start</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>LinkedIn retargeting</b><br><span class="badge bstart">Start</span> <span class="pill">IMP</span></td>
+          <td><b>Google high-intent</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Landing pages and offer</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>DemandSense signals</b><br><span class="badge bstart">Start</span> <span class="pill">IMP</span></td>
+        </tr>
+        <tr>
+          <td><b>Company-page content</b><br><span class="badge bstart">Start</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>Account-based, under-served tier</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Competitor conquest</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Conversion tracking rebuild</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>Website Visitor ID</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+        </tr>
+        <tr>
+          <td><b>Newsletter and blog</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>Founder-ads and switcher signals</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Brand defense</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Case-study and video proof</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP + Digital Trax</span></td>
+          <td><b>Conversion capture, interface</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+        </tr>
+        <tr>
+          <td><b>Thought Leader Ads</b><br><span class="badge bstart">Start</span> <span class="pill">IMP</span></td>
+          <td><b>Meta and programmatic</b><br><span class="badge blater">Later</span> <span class="pill">IMP</span></td>
+          <td><b>Search-visitor retargeting</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>Outreach on leaning-in accounts</b><br><span class="badge bbuild">Build</span> <span class="pill">IMP</span></td>
+          <td><b>HubSpot sync, influenced revenue</b><br><span class="badge blater">Later</span> <span class="pill">IMP + Digital Trax</span></td>
+        </tr>
+      </tbody>
+    </table></div>
+    <p class="body" style="font-size:13.5px;color:var(--muted)">Read the badges as phase, not a grade. The Start set is exactly the recommended entry in Paths Forward, so this board doubles as the answer to where the engagement begins.</p>
+  </section>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="view" id="howitworks">
+  <section class="blk">
+    <div class="secnum">HOW IT WORKS &nbsp;·&nbsp; SECTION 01</div>
+    <h2 class="sec">Each channel's <em>job in this account</em></h2>
+    <p class="sub">Digital Trax is a senior paid-media team, expert in every channel here, so this is not a primer on how the channels work. It is the job each one does in Digital Trax's own growth, and the order.</p>
+
+    <div class="card tl">
+      <div class="chhead"><span class="clabel" style="color:var(--canopy-text)">CREATE</span><span class="ctitle">Founder-led thought leadership</span><span class="ctags">Cheapest reach</span></div>
+      <p class="body" style="margin-top:0">Shlomo already posts credible operator takes and carries genuine conversion-optimization pedigree. Thought Leader Ads put those posts in front of founders and marketing leaders who are not yet searching. It needs no creative-discovery phase because the point of view already exists. Standard monthly production is one long-form video, six short clips, and nine posts, three a week, from the founder profile and the company page.</p>
+      <div class="why"><b>Job in this account:</b> create demand among the buyers before they search, and build the warm pool everything else retargets.</div>
+    </div>
+    <div class="card tb">
+      <div class="chhead"><span class="clabel" style="color:var(--blue-text)">CONNECT</span><span class="ctitle">LinkedIn retargeting and the hub</span><span class="ctags">The only firmographic filter</span></div>
+      <p class="body" style="margin-top:0">The only layer that can filter the content and site audience firmographically before spend: marketing leaders and founders at eleven-to-two-hundred-person United States companies. It qualifies the traffic the content earns, surfaces the most-engaged named accounts, and runs the account-based motion. It reads signal off every other channel, which is why it sits at the center.</p>
+      <div class="why"><b>Job in this account:</b> qualify the content and site audience to fit, convert the in-market visitor, and surface named accounts for the account-based and outreach plays.</div>
+    </div>
+    <div class="card tt">
+      <div class="chhead"><span class="clabel" style="color:var(--terra-text)">CAPTURE</span><span class="ctitle">Google paid search</span><span class="ctags">Capture and conquest</span></div>
+      <p class="body" style="margin-top:0">Unlike most categories, agency search demand is real. Google sharpens that into a paid capture and conquest lane: it defends the brand, captures in-market demand for a paid-media partner, and conquers competitor-alternative terms. It is a net-new build for Digital Trax's own marketing, so it ships with dedicated landing pages, and every click also feeds the retargeting pool.</p>
+      <div class="why"><b>Job in this account:</b> capture the in-market demand that already exists, conquer competitor terms, and feed the retargeting pool.</div>
+    </div>
+    <div class="card tm">
+      <div class="chhead"><span class="clabel" style="color:var(--moss-text)">ACTIVATE</span><span class="ctitle">Outreach on accounts leaning in</span><span class="ctags">Signal-triggered</span></div>
+      <p class="body" style="margin-top:0">Signal-triggered LinkedIn connects and email from the founder to the accounts a hiring or intent signal says are in-market now. This is where the most-engaged accounts from retargeting and the named companies from Website Visitor ID turn into conversations, along with the hidden-pipeline list of heavy engagers with no deal yet.</p>
+      <div class="why"><b>Job in this account:</b> turn signal and engagement into founder-to-founder conversations, especially at the switch moment.</div>
+    </div>
+    <div class="card tc">
+      <div class="chhead"><span class="clabel" style="color:var(--clay-text)">EXTEND</span><span class="ctitle">Meta and programmatic, later</span><span class="ctags">Inherits a pool</span></div>
+      <p class="body" style="margin-top:0">These reach the enriched buyers LinkedIn prices out, at a fraction of the cost per thousand impressions, and give account-based air cover where LinkedIn delivery is thin. They inherit a qualified pool, they cannot build one, which is why they come after the pool exists, not before.</p>
+      <div class="why"><b>Job in this account:</b> scale reach against an already-qualified pool once one exists. Not a starting channel.</div>
+    </div>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 170" role="img" aria-label="Channel sequence flow">
+          <g font-size="12" class="svglabel">
+            <rect x="15" y="40" width="180" height="52" rx="9" fill="none" stroke="var(--barcanopy)" stroke-width="2"/><text x="105" y="63" text-anchor="middle" fill="var(--canopy-text)" font-weight="700">CREATE</text><text x="105" y="81" text-anchor="middle" class="svgmuted" font-size="9.5">founder content</text>
+            <rect x="245" y="40" width="180" height="52" rx="9" fill="none" stroke="var(--barblue)" stroke-width="2"/><text x="335" y="63" text-anchor="middle" fill="var(--blue-text)" font-weight="700">CONNECT</text><text x="335" y="81" text-anchor="middle" class="svgmuted" font-size="9.5">LinkedIn, the hub</text>
+            <rect x="475" y="40" width="180" height="52" rx="9" fill="none" stroke="var(--barterra)" stroke-width="2"/><text x="565" y="63" text-anchor="middle" fill="var(--terra-text)" font-weight="700">CAPTURE</text><text x="565" y="81" text-anchor="middle" class="svgmuted" font-size="9.5">Google search</text>
+            <rect x="705" y="40" width="180" height="52" rx="9" fill="none" stroke="var(--barclay)" stroke-width="2"/><text x="795" y="63" text-anchor="middle" fill="var(--clay-text)" font-weight="700">EXTEND</text><text x="795" y="81" text-anchor="middle" class="svgmuted" font-size="9.5">Meta, later</text>
+          </g>
+          <g stroke="var(--muted)" stroke-width="1.5" fill="var(--muted)">
+            <line x1="195" y1="66" x2="240" y2="66"/><polygon points="240,62 248,66 240,70"/>
+            <line x1="425" y1="66" x2="470" y2="66"/><polygon points="470,62 478,66 470,70"/>
+            <line x1="655" y1="66" x2="700" y2="66"/><polygon points="700,62 708,66 700,70"/>
+          </g>
+          <line x1="15" y1="120" x2="885" y2="120" stroke="var(--barpink)" stroke-dasharray="4 5"/>
+          <text x="15" y="140" class="svgmuted" font-size="10">Intelligence and signals read off every layer, feeding retargeting and outreach.</text>
+        </svg>
+      </div>
+      <figcaption>The order is the argument. Create feeds Connect, Connect qualifies what Capture brings in, and Extend inherits the pool once one exists.</figcaption>
+    </figure>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">HOW IT WORKS &nbsp;·&nbsp; SECTION 02</div>
+    <h2 class="sec">The signal layer <em>underneath it all</em></h2>
+    <p class="sub">Most agencies rent a dashboard. Impactable runs on DemandSense, a signal platform it operates at depth, composing five signal sources into one account-level view: who is engaging, from what company, in what role, and how close they are to buying.</p>
+    <div class="grid3">
+      <div class="stat"><div class="n">5</div><div class="l">Signal sources composed</div></div>
+      <div class="stat"><div class="n">1</div><div class="l">Account-level view</div></div>
+      <div class="stat"><div class="n">3x+</div><div class="l">Pipeline rate, multi-touch vs single</div></div>
+    </div>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 250" role="img" aria-label="Five signal sources composed into one account view">
+          <g class="svglabel" font-size="11">
+            <rect x="10" y="18" width="250" height="34" rx="7" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="39">Customer relationship system</text>
+            <rect x="10" y="64" width="250" height="34" rx="7" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="85">LinkedIn paid engagement</text>
+            <rect x="10" y="110" width="250" height="34" rx="7" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="131">LinkedIn organic engagement</text>
+            <rect x="10" y="156" width="250" height="34" rx="7" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="177">Companies on the site</text>
+            <rect x="10" y="202" width="250" height="34" rx="7" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="223">People on the site</text>
+          </g>
+          <g stroke="var(--barcanopy)" stroke-width="1.5" fill="none" opacity="0.8">
+            <path d="M260 35 C 420 35, 460 110, 590 122"/><path d="M260 81 C 420 81, 470 115, 590 124"/>
+            <path d="M260 127 C 430 127, 470 127, 590 127"/><path d="M260 173 C 420 173, 470 140, 590 130"/>
+            <path d="M260 219 C 420 219, 460 145, 590 132"/>
+          </g>
+          <rect x="590" y="92" width="300" height="70" rx="10" fill="var(--barnavy)"/>
+          <text x="740" y="123" text-anchor="middle" class="svglabel" fill="#F4F1EA" font-size="13" font-weight="700">One account-level view</text>
+          <text x="740" y="143" text-anchor="middle" class="svgmuted" fill="rgba(216,212,200,.75)" font-size="10">who, from what company, how close to buying</text>
+        </svg>
+      </div>
+      <figcaption>Five signal sources composed into one account-level view. Multi-touch accounts convert to pipeline at over three times the rate of single-touch.</figcaption>
+    </figure>
+    <div class="grid2" style="margin-top:8px">
+      <div class="card tb"><h4 style="font-size:15px">Website Visitor ID</h4><div class="ev">Names the companies and the people on the site, so an anonymous visit from a marketing leader becomes a named account to pursue.</div></div>
+      <div class="card tb"><h4 style="font-size:15px">Account exposure and coverage</h4><div class="ev">Which target accounts are being served and engaging, and which are underserved, so each gets a different next play.</div></div>
+      <div class="card tb"><h4 style="font-size:15px">Accounts in motion</h4><div class="ev">Signal pools stacked into an engagement score, with a next action per account for outreach.</div></div>
+      <div class="card tb"><h4 style="font-size:15px">Segment verdicts and waste map</h4><div class="ev">Which segments to invest in, hold, or suppress, stated plainly, so budget only chases fit.</div></div>
+    </div>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 230" role="img" aria-label="Coverage waterfall from unaware to closed-won">
+          <line x1="20" y1="185" x2="880" y2="185" stroke="var(--line)"/>
+          <g class="svglabel" font-size="10.5">
+            <rect x="40" y="35" width="140" height="150" rx="4" fill="var(--barcanopy)"/><text x="110" y="205" text-anchor="middle">Unaware</text>
+            <rect x="210" y="75" width="140" height="110" rx="4" fill="var(--barblue)"/><text x="280" y="205" text-anchor="middle">Aware</text>
+            <rect x="380" y="110" width="140" height="75" rx="4" fill="var(--barclay)"/><text x="450" y="205" text-anchor="middle">Engaged</text>
+            <rect x="550" y="140" width="140" height="45" rx="4" fill="var(--barterra)"/><text x="620" y="205" text-anchor="middle">Active pipeline</text>
+            <rect x="720" y="160" width="140" height="25" rx="4" fill="var(--barmoss)"/><text x="790" y="205" text-anchor="middle">Closed-won</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>The coverage waterfall the board actually asks for: how the addressable universe moves from unaware to closed-won, as counts and percentages, not clicks. Shape is illustrative.</figcaption>
+    </figure>
+    <div class="callout blue"><div class="k">A note on ownership</div><p>DemandSense and Website Visitor ID are Impactable's own software, and Impactable operates the platform at depth. Stated plainly so it is clear where the capability comes from.</p></div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">HOW IT WORKS &nbsp;·&nbsp; SECTION 03</div>
+    <h2 class="sec">Attaching revenue, <em>through your HubSpot</em></h2>
+    <p class="sub">Digital Trax already runs HubSpot, so the measurement story leads here, not with clicks. Authorize the customer relationship system once, and deal and company data flow in and match to the accounts that saw or engaged the ads. Campaign Manager alone reports impressions and clicks and cannot answer whether the ads brought deals. This can.</p>
+    <div class="grid2">
+      <div class="card tb"><h4 style="font-size:15px">Influenced revenue</h4><div class="ev">Deals where the account had meaningful ad activity before the deal was created. Digital Trax chooses what counts and sets the window to its real sales cycle. Influenced pipeline, closed-won, and closed-lost in one view.</div></div>
+      <div class="card tb"><h4 style="font-size:15px">Hidden pipeline</h4><div class="ev">Accounts with heavy ad engagement and no deal record at all, surfaced automatically and exportable to the founder for outreach. For a lean team, the most useful list in the system.</div></div>
+    </div>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 230" role="img" aria-label="How influenced revenue is computed">
+          <g class="svglabel" font-size="10.5">
+            <rect x="10" y="30" width="200" height="30" rx="6" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="50">Ad impressions and clicks</text>
+            <rect x="10" y="98" width="200" height="30" rx="6" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="118">Site visits, named by Web ID</text>
+            <rect x="10" y="166" width="200" height="30" rx="6" fill="var(--card)" stroke="var(--barblue)" stroke-width="1.5"/><text x="24" y="186">Engagements</text>
+          </g>
+          <g stroke="var(--barcanopy)" stroke-width="1.5" fill="none"><path d="M210 45 C 300 45, 300 113, 360 113"/><path d="M210 113 L 360 113"/><path d="M210 181 C 300 181, 300 113, 360 113"/></g>
+          <rect x="360" y="88" width="180" height="50" rx="8" fill="var(--barnavy)"/><text x="450" y="118" text-anchor="middle" class="svglabel" fill="#F4F1EA" font-size="12" font-weight="700">Match to HubSpot</text>
+          <g stroke="var(--barcanopy)" stroke-width="1.5" fill="none"><path d="M540 113 C 600 113, 600 45, 660 45"/><path d="M540 113 L 660 113"/><path d="M540 113 C 600 113, 600 181, 660 181"/></g>
+          <g class="svglabel" font-size="10.5">
+            <rect x="660" y="30" width="220" height="30" rx="6" fill="var(--card)" stroke="var(--barmoss)" stroke-width="1.5"/><text x="674" y="50">Influenced pipeline and won</text>
+            <rect x="660" y="98" width="220" height="30" rx="6" fill="var(--card)" stroke="var(--barmoss)" stroke-width="1.5"/><text x="674" y="118">Hidden pipeline, no deal yet</text>
+            <rect x="660" y="166" width="220" height="30" rx="6" fill="var(--card)" stroke="var(--barmoss)" stroke-width="1.5"/><text x="674" y="186">Which audiences make pipeline</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Ad activity and named site visits match to HubSpot accounts, so revenue attaches to campaigns. Hidden pipeline, heavy engagement with no deal, is the list exported to outreach.</figcaption>
+    </figure>
+    <figure>
+      <div class="fig" style="max-width:720px;margin:0 auto">
+        <div style="position:relative;padding-bottom:56.25%;height:0;border-radius:10px;overflow:hidden">
+          <iframe src="https://www.youtube-nocookie.com/embed/7Pqs4jgyZA4" title="DemandSense influenced revenue walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allowfullscreen></iframe>
+        </div>
+      </div>
+      <figcaption style="text-align:center">How the influenced-revenue view works once the customer relationship system is connected.</figcaption>
+    </figure>
+
+    <h3 class="sub">What we report, and what we <em>would not promise</em></h3>
+    <div class="scroll"><table class="tbl" style="min-width:700px">
+      <thead><tr><th>Layer</th><th>What we report</th><th>What we would not promise</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Create</td><td>Reach, engaged accounts, and the rise in branded search and direct site traffic the content produces.</td><td>-</td></tr>
+        <tr><td class="k">Connect</td><td>A coverage waterfall, account exposure, and retargeting return.</td><td>A first-touch cost-per-lead scoreboard. Demand creation does not close on first touch.</td></tr>
+        <tr><td class="k">Capture</td><td>Qualified demo requests and cost per qualified lead where last-click is defensible.</td><td>-</td></tr>
+        <tr><td class="k">Intelligence</td><td>Influenced pipeline and closed-won through the HubSpot sync, and the hidden-pipeline list.</td><td>Full econometric marketing-mix modeling. That is a specialist discipline we would not claim.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout"><div class="k">Long-cycle success framing</div><p><b>For the first sixty days the read is not booked calls alone.</b> Account penetration, persona reach, and repeat engagement are the leading indicators that show the motion working while pipeline forms. Stated up front so a program doing exactly what it should is not mistaken for a failing one. Reporting is only as good as the capture underneath it, so conversion events are defined and verified in week one.</p></div>
+  </section>
+</section>
+
+<!-- ============ PATHS FORWARD ============ -->
+<section class="view" id="paths">
+  <section class="blk">
+    <div class="secnum">PATHS FORWARD &nbsp;·&nbsp; SECTION 01</div>
+    <h2 class="sec">Where we fit, <em>and where we'd start</em></h2>
+    <div class="grid2">
+      <div class="card tl">
+        <h4 style="font-size:16px">Where we fit well</h4>
+        <ul class="clean" style="margin-top:10px">
+          <li>You have a founder with a credible voice and real conversion pedigree. A thought-leadership engine is cheap to switch on because the point of view already exists.</li>
+          <li>You serve the tier the specialists skip, and you staff it senior. That is an ownable position nobody at your price is claiming.</li>
+          <li>Agency-search demand is real, so there is in-market demand to capture from day one, not only demand to create.</li>
+          <li>You already run HubSpot, so influenced-revenue reporting is available the moment we connect it.</li>
+        </ul>
+      </div>
+      <div class="card tl">
+        <h4 style="font-size:16px">Why we'd start here</h4>
+        <p class="body" style="margin-top:8px">We would begin with the founder thought-leadership and LinkedIn retargeting layer alone, with a light account-based motion. It uses assets you already have, needs no new demand created to start working, and proves the motion before any spend scales. Google capture comes next, then the cold and signal layer, then paid social and programmatic for reach. Each step is earned by the one below it. That is deliberate, and it is why the recommended entry is the lightest option, not the largest.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">The first <em>90 days</em></h3>
+    <figure>
+      <div class="fig figscroll">
+        <svg viewBox="0 0 900 300" role="img" aria-label="90-day sequence">
+          <g class="svgmuted" font-size="10">
+            <text x="180" y="20">Month 1</text><text x="420" y="20">Month 2</text><text x="660" y="20">Month 3</text>
+          </g>
+          <line x1="170" y1="28" x2="880" y2="28" stroke="var(--line)"/>
+          <line x1="410" y1="28" x2="410" y2="280" stroke="var(--line)" stroke-dasharray="3 4"/>
+          <line x1="650" y1="28" x2="650" y2="280" stroke="var(--line)" stroke-dasharray="3 4"/>
+          <g class="svglabel" font-size="11">
+            <text x="0" y="58">Tracking setup and events</text><rect x="170" y="46" width="120" height="20" rx="4" fill="var(--barnavy)"/>
+            <text x="0" y="98">Founder thought leadership</text><rect x="170" y="86" width="710" height="20" rx="4" fill="var(--barcanopy)"/>
+            <text x="0" y="138">LinkedIn retargeting</text><rect x="170" y="126" width="710" height="20" rx="4" fill="var(--barblue)"/>
+            <text x="0" y="178">Google capture and conquest</text><rect x="170" y="166" width="710" height="20" rx="4" fill="var(--barterra)"/>
+            <text x="0" y="218">Account-based and outreach</text><rect x="410" y="206" width="470" height="20" rx="4" fill="var(--barmoss)"/>
+            <text x="0" y="258">Website Visitor ID and revenue read</text><rect x="650" y="246" width="230" height="20" rx="4" fill="var(--barclay)"/>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Nothing spends before tracking is verified. Content, retargeting, and capture lead from Month 1; the account-based and outreach motion opens in Month 2; Website Visitor ID and the first influenced-revenue read come in Month 3, when scale is evaluated.</figcaption>
+    </figure>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">PATHS FORWARD &nbsp;·&nbsp; SECTION 02</div>
+    <h2 class="sec">Three ways <em>to start</em></h2>
+    <p class="sub">Scoped to Digital Trax, built from the recommended motion. These are proposed starting points; exact fees and scope are confirmed on the call. The management fee is always separate from ad spend, a flat fee priced to the operation, not a percentage of spend. Initial term three months.</p>
+    <div class="scroll">
+    <table class="pm" style="min-width:760px">
+      <tr>
+        <td class="rowlbl"></td>
+        <td class="rec"><span class="recpill">Recommended for Digital Trax</span><div class="ohead">Founder Engine + LinkedIn</div><div class="price">$2,500<span class="per"> /mo</span></div><div class="per">approx · up to $5k/mo LinkedIn spend</div></td>
+        <td class="rectint"><div class="ohead">Add Capture</div><div class="price">$4,000<span class="per"> /mo</span></div><div class="per">approx · adds Google</div></td>
+        <td><div class="ohead">Full System</div><div class="price">$6,000+<span class="per"> /mo</span></div><div class="per">approx · up to $25k spend</div></td>
+      </tr>
+      <tr>
+        <td class="rowlbl">The motion</td>
+        <td class="rec">Founder thought leadership creates demand; LinkedIn retargeting qualifies your traffic and surfaces named accounts.</td>
+        <td class="rectint">Everything in Option 1, plus Google capturing in-market and competitor demand into the same funnel.</td>
+        <td>Everything in Option 2, plus a cold and named-account motion, Website Visitor ID, and founder outreach.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Channels</td>
+        <td class="rec"><span class="ck">Thought leadership</span> · <span class="ck">LinkedIn retargeting</span> · <span class="cx">Google</span> · <span class="cx">Cold account-based</span></td>
+        <td class="rectint"><span class="ck">Thought leadership</span> · <span class="ck">LinkedIn retargeting</span> · <span class="ck">Google</span> · <span class="cx">Cold account-based</span></td>
+        <td><span class="ck">Thought leadership</span> · <span class="ck">LinkedIn, retarget and cold</span> · <span class="ck">Google</span> · <span class="ck">Outreach</span></td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Produced</td>
+        <td class="rec">Monthly: 1 long-form video, 6 clips, 9 posts. Strategy, interviews, editing, distribution.</td>
+        <td class="rectint">Above, plus Google campaign build and a comparison landing page.</td>
+        <td>Above, plus scored account lists and founder outreach sequences.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Signals and intelligence</td>
+        <td class="rec">Most-engaged named accounts, Company Hub, DemandSense signals.</td>
+        <td class="rectint">Above, plus Website Visitor ID <span class="cp">(optional)</span> and a cross-channel view.</td>
+        <td>Full five-source stack, Website Visitor ID, Clay enrichment, and the conversions interface.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Team</td>
+        <td class="rec">Strategist plus a thought-leadership and paid pod.</td>
+        <td class="rectint">Above, plus a multi-channel strategist.</td>
+        <td>Dedicated senior strategist and a full pod.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Reporting</td>
+        <td class="rec">Engagement, qualified reach, retargeting return.</td>
+        <td class="rectint">Above, plus dual-channel and blended cost per qualified lead.</td>
+        <td>Board-grade: influenced revenue through HubSpot, account movement, hidden pipeline.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl">Why it fits</td>
+        <td class="rec">Uses the founder voice you have, reaches the tier you own, and proves the motion before spend scales. The honest entry.</td>
+        <td class="rectint">Adds the in-market agency search that already exists, into the same funnel.</td>
+        <td>Opens the cold and outreach motion and turns HubSpot into influenced-revenue reporting.</td>
+      </tr>
+      <tr>
+        <td class="rowlbl"></td>
+        <td class="rec"><a class="btn primary" style="font-size:11px;padding:11px 16px" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Start here</a></td>
+        <td class="rectint"><a class="btn ghost" style="font-size:11px;padding:11px 16px" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Talk it through</a></td>
+        <td><a class="btn ghost" style="font-size:11px;padding:11px 16px" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Talk it through</a></td>
+      </tr>
+    </table>
+    </div>
+    <div class="freebar"><b>The Demand Plan stays free.</b> The competitor intelligence, targeting worksheet, and motion design this room is built from are Impactable's free Demand Plan. It is yours to keep regardless of what you decide.</div>
+  </section>
+
+  <section class="blk">
+    <div class="secnum">PATHS FORWARD &nbsp;·&nbsp; SECTION 03</div>
+    <h2 class="sec">Proof that <em>matches your situation</em></h2>
+    <div class="grid3">
+      <div class="card tl"><h4 style="font-size:15px">HeyReach</h4><div class="ev" style="color:var(--ink)">Thirteen times return, 158 customers, founder on camera. A product-led business, organic-heavy, whose earlier paid brought cheap sign-ups that churned.</div><div class="why"><b>Why this one for you:</b> founder-led, content-first, warm-traffic activation. The same play we would run for you.</div></div>
+      <div class="card tl"><h4 style="font-size:15px">Life sciences</h4><div class="ev" style="color:var(--ink)">From zero paid history to 32 conversions in 90 days.</div><div class="why"><b>Why this one for you:</b> a genuine cold start on paid, since Digital Trax is net-new to running paid for itself.</div></div>
+      <div class="card tl"><h4 style="font-size:15px">Professional services</h4><div class="ev" style="color:var(--ink)">About seventy-dollar cost per lead at a sixty percent form-completion rate, on a modest budget.</div><div class="why"><b>Why this one for you:</b> proof the economics work at a sensible budget, which matters for an accessible-tier own-marketing spend.</div></div>
+    </div>
+
+    <div class="callout"><div class="k">The recommendation</div><p><b>Start with Option 1, the Founder Engine plus LinkedIn.</b> It uses the founder voice you already have, reaches the tier you own better than anyone at your price, and proves the motion before spend scales, while the free Demand Plan stays in your hands regardless. Google capture, then the cold and signal layer, then scale, are each earned by the layer below. One system, sequenced, aimed at the buyers you serve best.</p></div>
+
+    <div class="ctablock dark-panel">
+      <h2>Run the engine you<br>build for <em>everyone else.</em></h2>
+      <p>Book a call and we'll scope the right starting point together. No pitch. The room is yours to keep either way.</p>
+      <div class="btnrow">
+        <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a strategy call</a>
+        <a class="btn ghost" href="https://impactable.marketing/competitor-intel-report" target="_blank" rel="noopener">See the free Demand Plan</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<div class="foot">
+  <div class="fb">IMPACTABLE &nbsp;//&nbsp; Intelligence Room &nbsp;·&nbsp; Digital Trax</div>
+  <div class="note">LinkedIn Marketing Partner (first cohort) · CAPI Certified Partner · DemandSense and Website Visitor ID are Impactable's own software. Built from public sources with no account access. Estimates are indicative, not forecasts. Unknowns, including budget, list sizes, and tracking state, are flagged rather than filled in, and are confirmed before any spend. Pricing reflects proposed starting points built from Impactable's current offer ladder; final scope and fees are set on the call.
+  <details style="margin-top:12px"><summary><span class="chip">+</span><span class="verb">Show </span>full notes and limitations</summary><div class="dbody" style="font-size:12px;color:var(--muted)">Competitor pricing, positioning, and proof are drawn from public sites and reviews as of August 2026 and may change. Search-volume classification is read from market structure and intent; exact monthly volume is a week-one Keyword Planner pull, and competitor paid presence is confirmed with an ad-library check before any lane is claimed. Audience sizes are estimates confirmed after the Insight Tag and list builds. Influenced-revenue reporting depends on connecting the customer relationship system and verifying conversion capture. This room is not indexed and was prepared for the contact who reached out; Impactable will confirm the right point of contact before any engagement.</div></details>
+  </div>
+</div>
+
+</div><!-- /wrap -->
+
+<script>
+(function(){
+  var root=document.documentElement, tbtn=document.getElementById('themeBtn');
+  var saved=null; try{saved=localStorage.getItem('imp_theme');}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  function icon(){tbtn.textContent = root.getAttribute('data-theme')==='light' ? '☀' : '☾';}
+  icon();
+  tbtn.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme')==='light'?'dark':'light';
+    root.setAttribute('data-theme',t);
+    try{localStorage.setItem('imp_theme',t);}catch(e){}
+    icon();
+  });
+  var views=['overview','whitespace','targeting','ecosystem','howitworks','paths'];
+  function show(v){
+    if(views.indexOf(v)===-1){v='overview';}
+    document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('active',s.id===v);});
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('active',t.dataset.v===v);});
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){var v=t.dataset.v;show(v);history.replaceState(null,'','#'+v);});});
+  document.querySelectorAll('[data-goto]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var v=a.dataset.goto;show(v);history.replaceState(null,'','#'+v);});});
+  window.addEventListener('hashchange',function(){show((location.hash||'#overview').slice(1));});
+  var initial=(location.hash||'#overview').slice(1);
+  show(views.indexOf(initial)===-1?'overview':initial);
+})();
+</script>
+</body>
+</html>
